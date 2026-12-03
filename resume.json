@@ -20,7 +20,8 @@
         "username": "dhiabenhamouda",
         "url": "https://linkedin.com/in/dhiabenhamouda"
       }
-    ]
+    ],
+    "url": "https://dhia-dbh.github.io/"
   },
   "work": [
     {
@@ -76,9 +77,10 @@
       "summary": "Funded six-month research stay and engineering thesis at TU Chemnitz."
     },
     {
-      "title": "1st Prize, AI Night hackathon",
+      "title": "1st Prize in all three challenges, AI Night hackathon",
       "date": "2024",
-      "awarder": "ARSII"
+      "awarder": "ARSII",
+      "summary": "Three first places in one night, with three internship offers."
     },
     {
       "title": "1st Prize, AI Wave hackathon",
@@ -91,14 +93,19 @@
       "awarder": "GDSC EPI"
     },
     {
+      "title": "A2SV continental semi-finalist",
+      "awarder": "A2SV (Africa to Silicon Valley)",
+      "summary": "Won the regional round and reached the semi-finals of the Africa-wide competition with an AI learning platform."
+    },
+    {
       "title": "IEEEXtreme programming competition, 1st place at university level (team)",
-      "date": "2022-10",
+      "date": "2021-10",
       "awarder": "IEEE"
     },
     {
-      "title": "15+ hackathons entered, 3 first prizes",
+      "title": "15+ hackathons entered, 5 first prizes",
       "date": "2024",
-      "summary": "First prizes at AI Night (ARSII), AI Wave (GDG Sousse) and Code of Duty (GDSC EPI)."
+      "summary": "Three first prizes at AI Night (ARSII), plus AI Wave (GDG Sousse) and Code of Duty (GDSC EPI)."
     }
   ],
   "certificates": [
@@ -223,14 +230,15 @@
     {
       "name": "EEG Foundation Challenge",
       "startDate": "2025",
-      "description": "Independent entries in 2025 (reaction-time decoding) and 2026 (BCI decoding, Track 02). More than 1,000 training runs tracked in MLflow.",
+      "description": "Independent entries in 2025 (reaction-time decoding) and 2026 (BCI decoding, Track 02). 2026 final result: 43rd of 1,199 participants (top 4%) in the official Sealed phase, 0.813 balanced accuracy. More than 1,000 training runs tracked in MLflow.",
       "keywords": [
         "EEG",
         "PyTorch",
         "MNE-Python",
         "MLflow",
         "cross-validation"
-      ]
+      ],
+      "url": "https://www.codabench.org/competitions/17982/#/results-tab"
     },
     {
       "name": "BtalaLos",
