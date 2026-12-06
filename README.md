@@ -28,15 +28,17 @@ TU Chemnitz showed me that I enjoy an open question as much as a working build, 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'cScale0': '#2C4A6B', 'cScaleLabel0': '#ffffff', 'cScale1': '#2F5876', 'cScaleLabel1': '#ffffff', 'cScale2': '#326680', 'cScaleLabel2': '#ffffff', 'cScale3': '#35748A', 'cScaleLabel3': '#ffffff', 'cScale4': '#38818D', 'cScaleLabel4': '#ffffff', 'cScale5': '#3A8C88', 'cScaleLabel5': '#ffffff'}}}%%
 timeline
-    2021 : 🎓 Started computer science engineering at ISIMM
+    2021 : 🎓 Started the integrated preparatory cycle at ISIMM
          : 🥇 IEEEXtreme, 1st place at ISIMM
-    2023 : ☁️ Microsoft Azure AI Fundamentals certified
+    2023 : 🎯 Passed the engineering entrance exam (concours), top 3% of my class
+         : ☁️ Microsoft Azure AI Fundamentals certified
     2024 : 👑 Top of my class, 1st of 57
          : 🏆 5 hackathon first prizes
          : 🌍 A2SV, continental semi-finalist
          : ⚙️ OZEOL, AI automation engineer intern
     2025 : 🤖 Proxym Group, junior AI engineer intern
          : 🧠 EEG Foundation Challenge
+         : 🦾 CPU robotics club, led the line follower division for a national competition
     2026 : 🇩🇪 DAAD scholarship, thesis at TU Chemnitz
          : 🎓 Graduated with highest honours
          : 🧠 EEG challenge, 43rd of 1,199 (top 4%)
