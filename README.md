@@ -33,6 +33,7 @@ timeline
     2023 : ☁️ Microsoft Azure AI Fundamentals certified
     2024 : 👑 Top of my class, 1st of 57
          : 🏆 5 hackathon first prizes
+         : 🌍 A2SV, continental semi-finalist
          : ⚙️ OZEOL, AI automation engineer intern
     2025 : 🤖 Proxym Group, junior AI engineer intern
          : 🧠 EEG Foundation Challenge
